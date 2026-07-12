@@ -13,7 +13,9 @@ public class CreateAndDisplayDoubles {
             values[i] = getDoubleInput(scanner, "Enter Value: ");
         }
 
-    printDouble(values);
+        printDouble(values);
+
+        scanner.close();
 
     }
 
