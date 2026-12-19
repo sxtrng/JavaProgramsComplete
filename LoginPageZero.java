@@ -17,5 +17,6 @@ public class LoginPageZero {
             System.out.println("Username is Incorrect");
         }
 
+        scanner.close();
     }
 }
